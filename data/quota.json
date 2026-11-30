@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T08:01:30.914Z",
+  "timestamp": "2026-11-30T08:11:17.112Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -741,11 +741,11 @@
           "sido": "경기",
           "region": "용인시",
           "vehicleType": "전기승용",
-          "quota_total": 4205,
+          "quota_total": 4242,
           "quota_priority": 200,
           "quota_corporate": 0,
           "quota_taxi": 60,
-          "quota_general": 3945,
+          "quota_general": 3982,
           "registered_total": 4257,
           "registered_priority": 1422,
           "registered_corporate": 66,
@@ -756,11 +756,11 @@
           "delivered_corporate": 66,
           "delivered_taxi": 104,
           "delivered_general": 2635,
-          "remaining_total": 0,
+          "remaining_total": 36,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 1310,
+          "remaining_general": 1347,
           "selected_total": 4257,
           "selectedRemaining_total": 0,
           "note": "★★ 전기승용차 대상자 선정 마감 종료 (2026.11.30. 09:00 기준) ★★ &#xa; &#xa; ★ 2026년 전기자동차 승용 추가 보급사업 일정 안내 ★&#xa; &#xa;   ○ 신청기간: 2026. 11. 6.(금) 15:00 ~ 16:30&#xa;      ※ 2026년 11월 6일 16시 30분 기준 접수물량의 150% 초과 접수로 접수 마감&#xa; &#xa;   ○ 보급기간: 2026. 11. 9.(월) ~ 12. 4.(금) 예산소진 시 조기마감&#xa; &#xa;   ○ 보급대수: 750대&#xa;      ※ 우선순위 없으며, 보급대수는 보급여건 및 예산범위 내에서 변동 가능&#xa;      ※ 보급대수의 150% 초과 접수 시 접수를 중단할 수 있음."
@@ -4498,9 +4498,9 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 71197,
+          "registered_total": 71196,
           "registered_priority": 39,
-          "registered_corporate": 68578,
+          "registered_corporate": 68577,
           "registered_taxi": 1108,
           "registered_general": 1472,
           "delivered_total": 57069,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28929,
-          "selected_total": 62932,
+          "selected_total": 62931,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-11-30T08:01:30.599Z"
+      "timestamp": "2026-11-30T08:11:17.059Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T07:01:25.971Z",
+  "timestamp": "2026-11-30T07:11:13.236Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -751,16 +751,16 @@
           "registered_corporate": 66,
           "registered_taxi": 105,
           "registered_general": 2664,
-          "delivered_total": 4204,
+          "delivered_total": 4205,
           "delivered_priority": 1401,
           "delivered_corporate": 66,
           "delivered_taxi": 104,
-          "delivered_general": 2633,
-          "remaining_total": 30,
+          "delivered_general": 2634,
+          "remaining_total": 29,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 1341,
+          "remaining_general": 1340,
           "selected_total": 4257,
           "selectedRemaining_total": 0,
           "note": "★★ 전기승용차 대상자 선정 마감 종료 (2026.11.30. 09:00 기준) ★★ &#xa; &#xa; ★ 2026년 전기자동차 승용 추가 보급사업 일정 안내 ★&#xa; &#xa;   ○ 신청기간: 2026. 11. 6.(금) 15:00 ~ 16:30&#xa;      ※ 2026년 11월 6일 16시 30분 기준 접수물량의 150% 초과 접수로 접수 마감&#xa; &#xa;   ○ 보급기간: 2026. 11. 9.(월) ~ 12. 4.(금) 예산소진 시 조기마감&#xa; &#xa;   ○ 보급대수: 750대&#xa;      ※ 우선순위 없으며, 보급대수는 보급여건 및 예산범위 내에서 변동 가능&#xa;      ※ 보급대수의 150% 초과 접수 시 접수를 중단할 수 있음."
@@ -2235,16 +2235,16 @@
           "registered_corporate": 2,
           "registered_taxi": 1,
           "registered_general": 107,
-          "delivered_total": 140,
+          "delivered_total": 141,
           "delivered_priority": 31,
           "delivered_corporate": 2,
           "delivered_taxi": 1,
-          "delivered_general": 106,
+          "delivered_general": 107,
           "remaining_total": 0,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 24,
+          "remaining_general": 23,
           "selected_total": 141,
           "selectedRemaining_total": 0,
           "note": "청양군 하반기 공고일: 2026.08.19.&#xa; 자세한 내용은 공고문을 통해 확인해 주시기 바랍니다.&#xa; &#xa; ----하반기 접수 마감되었습니다.-----&#xa; &#xa; !!!★27일 지원가능요청 후 오후에 대상자에게 순차적으로 문자발송 예정★!!!&#xa; !!★순번 물어보는 전화는 자제 요망★!!&#xa; &#xa; · 승용 65대 / 1대당 국비 5,000,000원 기준 산정&#xa;  - 접수기간: 2026. 8. 25. 9:00 ~ / 지원가능요청기간: 2026. 8. 27. 09:00~&#xa; &#xa; · 화물 36대 / 1대당 국비 11,000,000원 기준 산정&#xa;  - 접수기간: 2026. 8. 28. 9:00 ~ / 지원가능요청기간: 2026. 9. 1. 09:00~&#xa; &#xa; · 승합 4대 / 1대당 국비 15,000,000원 기준 산정&#xa;  - 접수기간: 2026. 9. 2. 9:00 ~ / 지원가능요청기간: 2026. 9 . 3. 09:00~&#xa; &#xa; ※구매신청서 작성시 전자서명 서류 인정&#xa; ※지원가능요청이 중복일 경우 자격부여 순으로 선정&#xa; ※예산 소진 시 조기마감&#xa; ※차종별 지원액 차이로 보급예정물량과 실제보급량이 상이할 수 있음"
@@ -4503,9 +4503,9 @@
           "registered_corporate": 68580,
           "registered_taxi": 1108,
           "registered_general": 1475,
-          "delivered_total": 57063,
+          "delivered_total": 57065,
           "delivered_priority": 22,
-          "delivered_corporate": 55184,
+          "delivered_corporate": 55186,
           "delivered_taxi": 786,
           "delivered_general": 1071,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-11-30T07:01:25.919Z"
+      "timestamp": "2026-11-30T07:11:13.180Z"
     }
   ]
 }

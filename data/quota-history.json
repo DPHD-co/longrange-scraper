@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 11. 30. PM 4:41:11 KST",
+  "lastUpdated": "2026. 11. 30. PM 4:51:16 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1370731,7 +1370731,7 @@
             "priority": 0,
             "corporate": 0,
             "taxi": 0,
-            "general": 1311
+            "general": 1310
           },
           "registered": {
             "total": 4257,
@@ -1370741,11 +1370741,11 @@
             "general": 2664
           },
           "delivered": {
-            "total": 4205,
+            "total": 4206,
             "priority": 1401,
             "corporate": 66,
             "taxi": 104,
-            "general": 2634
+            "general": 2635
           },
           "selected": 4257,
           "selectedRemaining": 0
@@ -1374807,7 +1374807,7 @@
             "general": 1430
           },
           "remaining": {
-            "total": 24,
+            "total": 23,
             "priority": 0,
             "corporate": 0,
             "taxi": 19,
@@ -1374821,13 +1374821,13 @@
             "general": 1038
           },
           "delivered": {
-            "total": 1552,
-            "priority": 523,
+            "total": 1553,
+            "priority": 524,
             "corporate": 25,
             "taxi": 54,
             "general": 950
           },
-          "selected": 1674,
+          "selected": 1675,
           "selectedRemaining": 0
         }
       },
@@ -1375222,11 +1375222,11 @@
             "general": 28929
           },
           "registered": {
-            "total": 71205,
+            "total": 71203,
             "priority": 39,
-            "corporate": 68584,
+            "corporate": 68583,
             "taxi": 1108,
-            "general": 1474
+            "general": 1473
           },
           "delivered": {
             "total": 57068,
@@ -1375235,7 +1375235,7 @@
             "taxi": 786,
             "general": 1071
           },
-          "selected": 62927,
+          "selected": 62934,
           "selectedRemaining": 0
         }
       },

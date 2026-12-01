@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T08:43:52.665Z",
+  "timestamp": "2026-12-01T08:51:12.140Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -4519,8 +4519,8 @@
         }
       ],
       "success": true,
-      "attempts": 3,
-      "timestamp": "2026-12-01T08:43:52.608Z"
+      "attempts": 1,
+      "timestamp": "2026-12-01T08:51:12.093Z"
     }
   ]
 }

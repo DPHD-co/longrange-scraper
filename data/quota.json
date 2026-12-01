@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T02:41:08.365Z",
+  "timestamp": "2026-12-01T02:51:08.433Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -751,16 +751,16 @@
           "registered_corporate": 66,
           "registered_taxi": 105,
           "registered_general": 2663,
-          "delivered_total": 4214,
+          "delivered_total": 4215,
           "delivered_priority": 1405,
           "delivered_corporate": 66,
           "delivered_taxi": 105,
-          "delivered_general": 2638,
-          "remaining_total": 28,
+          "delivered_general": 2639,
+          "remaining_total": 27,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 1344,
+          "remaining_general": 1343,
           "selected_total": 4256,
           "selectedRemaining_total": 0,
           "note": "★★ 전기승용차 대상자 선정 마감 종료 (2026.11.30. 09:00 기준) ★★ &#xa; &#xa; ★ 2026년 전기자동차 승용 추가 보급사업 일정 안내 ★&#xa; &#xa;   ○ 신청기간: 2026. 11. 6.(금) 15:00 ~ 16:30&#xa;      ※ 2026년 11월 6일 16시 30분 기준 접수물량의 150% 초과 접수로 접수 마감&#xa; &#xa;   ○ 보급기간: 2026. 11. 9.(월) ~ 12. 4.(금) 예산소진 시 조기마감&#xa; &#xa;   ○ 보급대수: 750대&#xa;      ※ 우선순위 없으며, 보급대수는 보급여건 및 예산범위 내에서 변동 가능&#xa;      ※ 보급대수의 150% 초과 접수 시 접수를 중단할 수 있음."
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 71185,
+          "registered_total": 71187,
           "registered_priority": 38,
-          "registered_corporate": 68568,
+          "registered_corporate": 68570,
           "registered_taxi": 1107,
           "registered_general": 1472,
-          "delivered_total": 57165,
+          "delivered_total": 57166,
           "delivered_priority": 22,
-          "delivered_corporate": 55281,
+          "delivered_corporate": 55282,
           "delivered_taxi": 789,
           "delivered_general": 1073,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-01T02:41:08.320Z"
+      "timestamp": "2026-12-01T02:51:08.386Z"
     }
   ]
 }

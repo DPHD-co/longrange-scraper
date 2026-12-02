@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T07:51:21.125Z",
+  "timestamp": "2026-12-02T08:01:26.915Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -2040,15 +2040,15 @@
           "registered_taxi": 15,
           "registered_general": 369,
           "delivered_total": 579,
-          "delivered_priority": 185,
+          "delivered_priority": 186,
           "delivered_corporate": 10,
           "delivered_taxi": 15,
-          "delivered_general": 369,
+          "delivered_general": 368,
           "remaining_total": 1,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 167,
+          "remaining_general": 168,
           "selected_total": 579,
           "selectedRemaining_total": 1,
           "note": "마감"
@@ -4498,21 +4498,21 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 71125,
+          "registered_total": 71129,
           "registered_priority": 37,
-          "registered_corporate": 68521,
+          "registered_corporate": 68525,
           "registered_taxi": 1104,
           "registered_general": 1463,
-          "delivered_total": 57555,
+          "delivered_total": 57556,
           "delivered_priority": 24,
           "delivered_corporate": 55666,
           "delivered_taxi": 791,
-          "delivered_general": 1074,
+          "delivered_general": 1075,
           "remaining_total": 0,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 28926,
+          "remaining_general": 28925,
           "selected_total": 62984,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-02T07:51:21.090Z"
+      "timestamp": "2026-12-02T08:01:26.864Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T03:41:07.671Z",
+  "timestamp": "2026-12-02T03:51:09.290Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3439,16 +3439,16 @@
           "registered_corporate": 17,
           "registered_taxi": 22,
           "registered_general": 707,
-          "delivered_total": 1016,
+          "delivered_total": 1017,
           "delivered_priority": 323,
           "delivered_corporate": 16,
           "delivered_taxi": 21,
-          "delivered_general": 656,
-          "remaining_total": 4,
+          "delivered_general": 657,
+          "remaining_total": 3,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 329,
+          "remaining_general": 328,
           "selected_total": 1053,
           "selectedRemaining_total": 0,
           "note": "※ 승용, 화물 마감&#xa; &#xa; ◀왼쪽 잔여대수와 실제 잔여대수 다름"
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-02T03:41:07.618Z"
+      "timestamp": "2026-12-02T03:51:09.240Z"
     }
   ]
 }

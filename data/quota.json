@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T02:21:09.964Z",
+  "timestamp": "2026-12-02T02:31:15.821Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -415,11 +415,11 @@
           "registered_corporate": 39,
           "registered_taxi": 62,
           "registered_general": 1562,
-          "delivered_total": 2318,
+          "delivered_total": 2319,
           "delivered_priority": 820,
           "delivered_corporate": 35,
           "delivered_taxi": 47,
-          "delivered_general": 1416,
+          "delivered_general": 1417,
           "remaining_total": 0,
           "remaining_priority": 0,
           "remaining_corporate": 0,
@@ -3238,11 +3238,11 @@
           "quota_corporate": 0,
           "quota_taxi": 4,
           "quota_general": 202,
-          "registered_total": 246,
+          "registered_total": 245,
           "registered_priority": 48,
           "registered_corporate": 9,
           "registered_taxi": 3,
-          "registered_general": 186,
+          "registered_general": 185,
           "delivered_total": 233,
           "delivered_priority": 43,
           "delivered_corporate": 9,
@@ -3253,7 +3253,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 1,
           "remaining_general": 24,
-          "selected_total": 246,
+          "selected_total": 245,
           "selectedRemaining_total": 0,
           "note": "★대상자 선정 완료됐습니다★&#xa; 지원가능요청번호 승용 285번, 화물 94번까지 입니다. &#xa; ====================================&#xa; ※  선정대상차량이 10일내 출고 하지 않으면 차순위에 부여&#xa; (대상자에게 개별 연락)"
         },
@@ -4503,9 +4503,9 @@
           "registered_corporate": 68555,
           "registered_taxi": 1104,
           "registered_general": 1466,
-          "delivered_total": 57536,
+          "delivered_total": 57539,
           "delivered_priority": 24,
-          "delivered_corporate": 55648,
+          "delivered_corporate": 55651,
           "delivered_taxi": 790,
           "delivered_general": 1074,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-02T02:21:09.909Z"
+      "timestamp": "2026-12-02T02:31:15.773Z"
     }
   ]
 }

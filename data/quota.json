@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T05:01:27.462Z",
+  "timestamp": "2026-12-03T05:11:12.025Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -751,16 +751,16 @@
           "registered_corporate": 66,
           "registered_taxi": 105,
           "registered_general": 2656,
-          "delivered_total": 4227,
+          "delivered_total": 4228,
           "delivered_priority": 1412,
           "delivered_corporate": 66,
           "delivered_taxi": 105,
-          "delivered_general": 2644,
-          "remaining_total": 15,
+          "delivered_general": 2645,
+          "remaining_total": 14,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 1338,
+          "remaining_general": 1337,
           "selected_total": 4246,
           "selectedRemaining_total": 0,
           "note": "★★ 전기승용차 대상자 선정 마감 종료 (2026.11.30. 09:00 기준) ★★ &#xa; &#xa; ★ 2026년 전기자동차 승용 추가 보급사업 일정 안내 ★&#xa; &#xa;   ○ 신청기간: 2026. 11. 6.(금) 15:00 ~ 16:30&#xa;      ※ 2026년 11월 6일 16시 30분 기준 접수물량의 150% 초과 접수로 접수 마감&#xa; &#xa;   ○ 보급기간: 2026. 11. 9.(월) ~ 12. 4.(금) 예산소진 시 조기마감&#xa; &#xa;   ○ 보급대수: 750대&#xa;      ※ 우선순위 없으며, 보급대수는 보급여건 및 예산범위 내에서 변동 가능&#xa;      ※ 보급대수의 150% 초과 접수 시 접수를 중단할 수 있음."
@@ -3126,11 +3126,11 @@
           "quota_corporate": 1,
           "quota_taxi": 1,
           "quota_general": 109,
-          "registered_total": 156,
+          "registered_total": 155,
           "registered_priority": 29,
           "registered_corporate": 7,
           "registered_taxi": 1,
-          "registered_general": 119,
+          "registered_general": 118,
           "delivered_total": 94,
           "delivered_priority": 13,
           "delivered_corporate": 5,
@@ -4503,9 +4503,9 @@
           "registered_corporate": 68523,
           "registered_taxi": 1104,
           "registered_general": 1462,
-          "delivered_total": 57759,
+          "delivered_total": 57760,
           "delivered_priority": 24,
-          "delivered_corporate": 55869,
+          "delivered_corporate": 55870,
           "delivered_taxi": 791,
           "delivered_general": 1075,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-03T05:01:27.412Z"
+      "timestamp": "2026-12-03T05:11:11.972Z"
     }
   ]
 }

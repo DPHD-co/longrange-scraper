@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 3. AM 10:31:17 KST",
+  "lastUpdated": "2026. 12. 3. AM 10:41:14 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1388658,11 +1388658,11 @@
             "general": 58
           },
           "registered": {
-            "total": 1596,
+            "total": 1595,
             "priority": 400,
             "corporate": 26,
             "taxi": 46,
-            "general": 1124
+            "general": 1123
           },
           "delivered": {
             "total": 1282,
@@ -1388671,7 +1388671,7 @@
             "taxi": 46,
             "general": 941
           },
-          "selected": 1285,
+          "selected": 1284,
           "selectedRemaining": 0
         }
       },
@@ -1390494,11 +1390494,11 @@
             "general": 210
           },
           "registered": {
-            "total": 598,
+            "total": 597,
             "priority": 176,
             "corporate": 10,
             "taxi": 4,
-            "general": 408
+            "general": 407
           },
           "delivered": {
             "total": 578,
@@ -1390507,8 +1390507,8 @@
             "taxi": 4,
             "general": 390
           },
-          "selected": 598,
-          "selectedRemaining": 2
+          "selected": 597,
+          "selectedRemaining": 3
         }
       },
       "4728": {
@@ -1391249,8 +1391249,8 @@
             "general": 1035
           },
           "delivered": {
-            "total": 1581,
-            "priority": 529,
+            "total": 1582,
+            "priority": 530,
             "corporate": 26,
             "taxi": 54,
             "general": 972
@@ -1391650,20 +1391650,20 @@
             "general": 28925
           },
           "registered": {
-            "total": 71129,
+            "total": 71126,
             "priority": 37,
-            "corporate": 68526,
+            "corporate": 68523,
             "taxi": 1104,
             "general": 1462
           },
           "delivered": {
-            "total": 57699,
+            "total": 57702,
             "priority": 24,
-            "corporate": 55809,
+            "corporate": 55812,
             "taxi": 791,
             "general": 1075
           },
-          "selected": 62994,
+          "selected": 62991,
           "selectedRemaining": 0
         }
       },

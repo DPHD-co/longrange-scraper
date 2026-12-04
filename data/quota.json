@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T06:41:12.243Z",
+  "timestamp": "2026-12-04T06:51:12.030Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -18,20 +18,20 @@
           "quota_corporate": 0,
           "quota_taxi": 1650,
           "quota_general": 15352,
-          "registered_total": 19444,
-          "registered_priority": 5773,
+          "registered_total": 19443,
+          "registered_priority": 5772,
           "registered_corporate": 609,
           "registered_taxi": 1625,
           "registered_general": 11437,
-          "delivered_total": 19420,
+          "delivered_total": 19421,
           "delivered_priority": 5763,
           "delivered_corporate": 608,
-          "delivered_taxi": 1623,
+          "delivered_taxi": 1624,
           "delivered_general": 11426,
-          "remaining_total": 228,
+          "remaining_total": 227,
           "remaining_priority": 0,
           "remaining_corporate": 0,
-          "remaining_taxi": 27,
+          "remaining_taxi": 26,
           "remaining_general": 3926,
           "selected_total": 19441,
           "selectedRemaining_total": 207,
@@ -4498,9 +4498,9 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 71162,
+          "registered_total": 71161,
           "registered_priority": 37,
-          "registered_corporate": 68558,
+          "registered_corporate": 68557,
           "registered_taxi": 1106,
           "registered_general": 1461,
           "delivered_total": 58582,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28925,
-          "selected_total": 62986,
+          "selected_total": 62987,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-04T06:41:12.187Z"
+      "timestamp": "2026-12-04T06:51:11.967Z"
     }
   ]
 }

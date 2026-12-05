@@ -340,7 +340,12 @@ jobs:
           # 재시도 루프: (1)Pages 전파 확인 → (2)재검증 POST. 응답 body의 ok:true 일 때만 성공.
           #   HTTP 200이어도 ok:false(전파 미완/defer)면 재시도 — 놓침을 거의 0으로. 최대 5회(사이 15s).
           #   전파 전 발사하면 낡은 데이터로 재생성되므로 반드시 전파 확인 후 POST.
-          PAGES_URL="https://koungsday.github.io/longrange-scraper/quota.json"
+          # ★주소를 하드코딩하지 않는다 — 2026-12-05 계정명이 koungsday → DPHD-co 로 바뀌자
+          #   옛 github.io 주소가 사라져 전파 확인이 영영 실패할 뻔했다. 소유자·저장소 이름에서 만든다
+          #   (github.io 호스트는 소문자).
+          OWNER_LC=$(printf '%s' "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')
+          PAGES_URL="https://${OWNER_LC}.github.io/${GITHUB_REPOSITORY#*/}/quota.json"
+          echo "Pages 확인 주소: $PAGES_URL"
           OK=false
           HTTP=000
           POSTED=0   # POST 를 한 번이라도 보냈나 — 안 보냈으면 실패 까닭은 웹훅이 아니라 Pages 다

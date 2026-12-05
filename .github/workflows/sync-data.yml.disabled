@@ -29,7 +29,7 @@ jobs:
       - name: Checkout koungs-day-web (대상 리포)
         uses: actions/checkout@v4
         with:
-          repository: H-NKGS/vw-k-com
+          repository: DPHD-co/vw-k-com
           token: ${{ secrets.PAT_TOKEN }}
           path: web
 

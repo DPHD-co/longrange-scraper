@@ -29,7 +29,7 @@ jobs:
       - name: Checkout koungs-day-web (대상 리포)
         uses: actions/checkout@v4
         with:
-          repository: DPHD-co/vw-k-com
+          repository: H-NKGS/vw-k-com
           token: ${{ secrets.PAT_TOKEN }}
           path: web
 
@@ -63,7 +63,7 @@ jobs:
             - Updated subsidies.json
             - Updated quota.json
 
-            Synced from DPHD-co/longrange-scraper @ ${{ github.sha }}"
+            Synced from H-NKGS/longrange-scraper @ ${{ github.sha }}"
 
             git push
 

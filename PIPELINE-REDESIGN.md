@@ -71,7 +71,7 @@ EV.OR.KR (정부 사이트)
 
 GitHub Pages (데이터 CDN)
   │
-  └─ https://dphd-co.github.io/longrange-scraper/
+  └─ https://h-nkgs.github.io/longrange-scraper/
         ├─ quota.json
         ├─ years.json
         ├─ 2025/subsidies.json
@@ -107,7 +107,7 @@ koungs-day-web (Vercel)
 
 - **소스**: GitHub Actions (`actions/deploy-pages@v4`)
 - **서빙 경로**: `data/` 폴더 전체
-- **URL**: `https://dphd-co.github.io/longrange-scraper/`
+- **URL**: `https://h-nkgs.github.io/longrange-scraper/`
 - **CORS**: GitHub Pages는 기본적으로 CORS 허용 (public repo)
 
 ---
@@ -188,7 +188,7 @@ scraper repo (원본 + 이력)     GitHub Pages (서빙)
 
 | 파일 | 작업 | 설명 |
 |------|------|------|
-| 데이터 fetch URL | **수정** | `/data/` → `https://dphd-co.github.io/longrange-scraper/` |
+| 데이터 fetch URL | **수정** | `/data/` → `https://h-nkgs.github.io/longrange-scraper/` |
 | `public/data/` | **삭제 가능** | 더 이상 이 경로로 데이터 제공하지 않음 |
 | `update-all-data.yml` | **검토** | Redis 스냅샷 등 데이터 fetch URL 변경 필요할 수 있음 |
 

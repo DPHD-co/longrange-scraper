@@ -39,7 +39,7 @@ GitHub Actions → /api/quota/sync → Redis (quota:daily:*)
 | `{year}/subsidies.json` | 보조금 데이터 | 1일 1회 |
 | `{year}/vehicles.json` | 차량 데이터 | 1일 1회 |
 
-Base URL: `https://dphd-co.github.io/longrange-scraper/`
+Base URL: `https://h-nkgs.github.io/longrange-scraper/`
 
 ---
 
@@ -99,7 +99,7 @@ Base URL: `https://dphd-co.github.io/longrange-scraper/`
 ### 1. 데이터 fetch
 
 ```javascript
-const SCRAPER_BASE = 'https://dphd-co.github.io/longrange-scraper';
+const SCRAPER_BASE = 'https://h-nkgs.github.io/longrange-scraper';
 
 async function fetchQuotaHistory() {
   const res = await fetch(`${SCRAPER_BASE}/quota-history.json`);

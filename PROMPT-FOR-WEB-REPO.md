@@ -16,16 +16,16 @@
 
 ## 새 데이터 URL
 
-**Base URL**: `https://koungsday.github.io/longrange-scraper`
+**Base URL**: `https://dphd-co.github.io/longrange-scraper`
 
 | 데이터 | 새 URL |
 |--------|--------|
-| 할당량 | `https://koungsday.github.io/longrange-scraper/quota.json` |
-| 연도 목록 | `https://koungsday.github.io/longrange-scraper/years.json` |
-| 보조금 (2026) | `https://koungsday.github.io/longrange-scraper/2026/subsidies.json` |
-| 차량 (2026) | `https://koungsday.github.io/longrange-scraper/2026/vehicles.json` |
-| 보조금 (2025) | `https://koungsday.github.io/longrange-scraper/2025/subsidies.json` |
-| 차량 (2025) | `https://koungsday.github.io/longrange-scraper/2025/vehicles.json` |
+| 할당량 | `https://dphd-co.github.io/longrange-scraper/quota.json` |
+| 연도 목록 | `https://dphd-co.github.io/longrange-scraper/years.json` |
+| 보조금 (2026) | `https://dphd-co.github.io/longrange-scraper/2026/subsidies.json` |
+| 차량 (2026) | `https://dphd-co.github.io/longrange-scraper/2026/vehicles.json` |
+| 보조금 (2025) | `https://dphd-co.github.io/longrange-scraper/2025/subsidies.json` |
+| 차량 (2025) | `https://dphd-co.github.io/longrange-scraper/2025/vehicles.json` |
 
 ## 해야 할 작업
 
@@ -34,12 +34,12 @@
 프론트엔드에서 데이터를 가져오는 모든 곳의 URL을 변경해주세요:
 
 - **변경 전**: `/data/quota.json`, `/data/years.json`, `/data/2026/subsidies.json` 등 (로컬 경로)
-- **변경 후**: `https://koungsday.github.io/longrange-scraper/quota.json` 등 (GitHub Pages 외부 URL)
+- **변경 후**: `https://dphd-co.github.io/longrange-scraper/quota.json` 등 (GitHub Pages 외부 URL)
 
 데이터 base URL을 환경변수나 상수로 관리하면 좋습니다:
 ```typescript
 // 예시
-const DATA_BASE_URL = process.env.NEXT_PUBLIC_DATA_URL || 'https://koungsday.github.io/longrange-scraper';
+const DATA_BASE_URL = process.env.NEXT_PUBLIC_DATA_URL || 'https://dphd-co.github.io/longrange-scraper';
 ```
 
 ### 2. `public/data/` 정리
@@ -62,6 +62,6 @@ GitHub Pages는 public repo에 대해 CORS를 기본 허용하지만, 혹시 문
 
 ## 참고
 
-- scraper repo: `koungsday/longrange-scraper`
+- scraper repo: `DPHD-co/longrange-scraper`
 - 설계 문서: `longrange-scraper/PIPELINE-REDESIGN.md` (Phase 3 참조)
 - GitHub Pages는 scraper repo의 Settings → Pages에서 "GitHub Actions" 소스로 활성화 필요

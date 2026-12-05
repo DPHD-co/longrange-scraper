@@ -63,7 +63,7 @@ jobs:
             - Updated subsidies.json
             - Updated quota.json
 
-            Synced from DPHD-co/longrange-scraper @ ${{ github.sha }}"
+            Synced from H-NKGS/longrange-scraper @ ${{ github.sha }}"
 
             git push
 

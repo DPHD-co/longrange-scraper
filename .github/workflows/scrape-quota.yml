@@ -1,7 +1,7 @@
 name: EV Quota Scraper
 
 on:
-  workflow_dispatch:     # cron-job.org에서 10분마다 트리거
+  workflow_dispatch:     # Cloudflare Worker(lr-quota-cron, cron-worker/)가 10분마다 트리거
 
 # 10분마다 실행되므로 오래된 런은 즉시 취소하고 최신 런만 실행
 # scrape.yml과는 별도 그룹 사용 (Pages 충돌은 continue-on-error로 처리)

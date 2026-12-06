@@ -28,8 +28,9 @@ Cloudflare Worker "lr-quota-cron" (cron-worker/, Cron Trigger */10 * * * * UTC)
 ### 수동 재배포
 
 - GitHub → Actions → "Deploy Cron Worker (lr-quota-cron)" → **Run workflow** (main).
-- 로컬에서: `cd cron-worker && npx wrangler deploy` (Cloudflare 로그인 필요, 토큰은 `npx wrangler secret put GH_DISPATCH_TOKEN` 으로 별도 등록).
-- 배포 전 점검: `cd cron-worker && npx wrangler deploy --dry-run`.
+- 로컬에서: `cd cron-worker && npm ci && npx wrangler deploy` (Cloudflare 로그인 필요, 토큰은 `npx wrangler secret put GH_DISPATCH_TOKEN` 으로 별도 등록).
+- 배포 전 점검: `cd cron-worker && npm ci && npx wrangler deploy --dry-run`.
+- wrangler 버전은 `cron-worker/package.json` 에 고정돼 있다(4.171.0). 올릴 때는 `deploy-cron-worker.yml` 의 `wranglerVersion` 도 같은 값으로 바꾼다.
 
 ### 멈췄을 때 확인 순서
 
